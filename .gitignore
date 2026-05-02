@@ -1,0 +1,26 @@
+# Maven
+target/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+
+# Eclipse/Maven settings
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
